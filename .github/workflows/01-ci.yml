@@ -10,5 +10,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
       - name: Build Docker Image
-        run: docker build -t nginx-custom .
+        run: docker build -f nginx.Dockerfile -t nginx-custom .
       
